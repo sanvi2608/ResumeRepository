@@ -1,0 +1,315 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Body */
+body {
+    background-color: #FFEABB;
+    color: #333;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #FE81D4, #FAACBF);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 1.2rem;
+}
+
+/* Container */
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+/* Sections */
+section {
+    background: white;
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+section:hover {
+    transform: translateY(-5px);
+}
+
+h2 {
+    margin-bottom: 15px;
+     color: #FE81D4;
+}
+
+/* About Section */
+.about {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.about img {
+    width: 120px;
+    border-radius: 50%;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th, table td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+table th {
+     background-color: #FE81D4;
+    color: white;
+}
+
+/* List */
+ul {
+    padding-left: 20px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #333;
+    color: white;
+    margin-top: 20px;
+}
+/* Education + Awards Layout */
+.edu-awards {
+    display: flex;
+    gap: 20px;
+}
+
+/* Individual Boxes */
+.education, .awards {
+    flex: 1;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .edu-awards {
+        flex-direction: column;
+    }
+}
+/* Better Table Styling */
+.education table {
+    margin-top: 10px;
+}
+
+.education td {
+    background-color: #f9fbfd;
+}
+
+.education tr:hover {
+    background-color: #eef6ff;
+}
+/* Card Styling */
+.card {
+    background: #f9fbfd;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+/* Images inside cards */
+.card img {
+    width: 100%;
+    max-height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* Hover effect */
+.card:hover {
+    transform: translateY(-5px);
+    background-color: #fff5f8;
+}
+/* Better text styling */
+.card h3 {
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.card p {
+    font-size: 0.95rem;
+    color: #555;
+}
+/* Projects + Extracurricular Layout */
+.projects-extra {
+    display: flex;
+    gap: 20px;
+}
+
+/* Individual Boxes */
+.projects, .extra {
+    flex: 1;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Article spacing */
+.projects article {
+    margin-bottom: 15px;
+}
+
+/* Responsive for mobile */
+@media (max-width: 768px) {
+    .projects-extra {
+        flex-direction: column;
+    }
+}
+/* Icons */
+.extra-list i {
+    color: #FE81D4;
+    margin-right: 10px;
+}
+/* Skill container */
+.skill {
+    margin-bottom: 15px;
+}
+
+/* Progress background */
+.progress {
+    width: 100%;
+    height: 10px;
+    background: linear-gradient(135deg, #FE81D4, #FAACBF);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Progress bar */
+.progress-bar {
+    height: 100%;
+    width: 0;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    border-radius: 10px;
+    animation: fillBar 2s forwards;
+}
+
+/* Skill Levels */
+.progress-bar.art { width: 75%; }   /* Intermediate */
+.progress-bar.html { width: 50%; }  /* Beginner */
+.progress-bar.acc { width: 50%; }   /* Beginner */
+.progress-bar.qa { width: 70%; }    /* Intermediate */
+
+/* Animation */
+@keyframes fillBar {
+    from {
+        width: 0;
+    }
+}
+/* Skills + Hobbies Layout */
+.skills-hobbies {
+    display: flex;
+    gap: 20px;
+}
+
+/* Boxes */
+.skills, .hobbies {
+    flex: 1;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Hobby list */
+.hobby-list {
+    padding-left: 20px;
+}
+
+.hobby-list li {
+    margin-bottom: 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .skills-hobbies {
+        flex-direction: column;
+    }
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #333;
+    color: white;
+}
+
+footer p {
+    margin: 5px 0;
+}
+.hobby-list i {
+   color: #FE81D4;
+    margin-right: 10px;
+}
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+     background: #FE81D4;
+    color: white;
+    padding: 15px 30px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Logo */
+.logo {
+    font-size: 1.3rem;
+}
+
+/* Links */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+/* Hover effect */
+.nav-links a:hover {
+    color:  #FFEABB;
+}
+/* Section Cards */
+section, .education, .awards, .projects, .extra, .skills, .hobbies {
+    background: white;
+}
